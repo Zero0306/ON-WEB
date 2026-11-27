@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin: 10px;
+}
+
+.khung-chinh {
+  width: 96%;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.header,
+.footer {
+  background-color: #e6f2ff;
+  padding: 10px;
+}
+
+.header {
+  text-align: center;
+}
+
+.menu-trai {
+  width: 22%;
+  min-width: 200px;
+  background-color: #f9f9f9;
+  vertical-align: top;
+  padding: 8px;
+}
+
+.noi-dung-menu {
+  position: sticky;
+  top: 10px;
+}
+
+.menu-trai ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 4px 0 10px 0;
+}
+
+.menu-trai ul li a,
+.btn-home {
+  display: block;
+  padding: 5px 10px;
+  margin-bottom: 3px;
+  border: 1px solid #999;
+  text-decoration: none;
+  color: #000;
+  background-color: #fff;
+}
+
+.menu-trai ul li a:hover,
+.btn-home:hover {
+  background-color: #d9ecff;
+  font-weight: bold;
+}
+
+.noi-dung-phai {
+  width: 78%;
+  vertical-align: top;
+  padding: 15px;
+}
+
+.noi-dung-phai table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.noi-dung-phai table th {
+  background-color: #e6f2ff;
+  padding: 8px;
+}
+
+.noi-dung-phai table td {
+  padding: 7px;
+}
+
+input,
+select,
+button {
+  padding: 5px 8px;
+  margin-top: 4px;
+}
